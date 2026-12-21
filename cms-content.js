@@ -1,0 +1,77 @@
+/* Public content only. No credentials or CMS authentication are stored here. */
+(() => {
+  'use strict';
+  const sections = ['nav','home','about','programs','teachers','news','contact','footer'];
+  const base = new URL('.', document.baseURI);
+  const text = (v) => typeof v === 'string' ? v : '';
+  function imageUrl(value) {
+    if (typeof value !== 'string' || !/^\/?uploads\/[\w%./ -]+\.(jpg|jpeg|png|webp)$/i.test(value) || value.includes('..')) return null;
+    const url = new URL(value.replace(/^\//, ''), base);
+    return url.origin === base.origin && url.pathname.startsWith(new URL('uploads/',base).pathname) ? url.href : null;
+  }
+  function externalLink(value) {
+    if (typeof value !== 'string' || !value.trim()) return null;
+    try { const url = new URL(value); return url.protocol === 'https:' ? url.href : null; }
+    catch (_) { return null; }
+  }
+  function applyImage(el, value) {
+    const url = imageUrl(value); if (!url) return;
+    const img = document.createElement('img'); img.src = url; img.alt = ''; img.loading = 'lazy';
+    img.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none';
+    img.addEventListener('error', () => img.remove(), {once:true});
+    if (el.classList.contains('teacher-avatar')) {
+      el.style.position='relative'; el.style.overflow='hidden'; img.style.borderRadius='50%';
+    } else { el.prepend(img); return; }
+    el.append(img);
+  }
+  function applyFields(section, data) {
+    const lookup = (key) => data[key.split('.')[1]];
+    document.querySelectorAll('[data-cms^="'+section+'."]').forEach(el => {
+      const v = lookup(el.dataset.cms);
+      if (typeof v === 'string' && v !== el.textContent) el.textContent = v;
+      if (v && typeof v === 'object' && typeof v.uz === 'string' && typeof v.en === 'string') {
+        const lang = document.documentElement.lang === 'en' ? 'en' : 'uz';
+        const changed = v[lang] !== el.dataset[lang];
+        el.dataset.uz = v.uz; el.dataset.en = v.en;
+        if (changed) el.textContent = v[lang];
+      }
+    });
+    document.querySelectorAll('[data-cms-image^="'+section+'."]').forEach(el => applyImage(el,lookup(el.dataset.cmsImage)));
+    document.querySelectorAll('[data-cms-link^="'+section+'."]').forEach(el => {
+      const url = externalLink(lookup(el.dataset.cmsLink));
+      if(url) { el.href=url; el.target='_blank'; el.rel='noopener noreferrer'; }
+    });
+  }
+  function localized(tag, cls, uz, en) {
+    const el=document.createElement(tag); el.className=cls;
+    el.dataset.uz=text(uz); el.dataset.en=text(en);
+    el.textContent=document.documentElement.lang==='en'?el.dataset.en:el.dataset.uz;
+    return el;
+  }
+  function appendNews(rows) {
+    const grid=document.querySelector('#news .news-grid'); if(!grid || !Array.isArray(rows))return;
+    rows.forEach(row=>{
+      if(!row || !text(row.title_uz) || !text(row.title_en))return;
+      const card=document.createElement('div'); card.className='news-card';
+      const visual=document.createElement('div'); visual.className='news-img';
+      const emoji=document.createElement('div');emoji.className='news-img-icon';emoji.textContent='📰';visual.append(emoji);
+      applyImage(visual,row.image);
+      const stripe=document.createElement('div');stripe.className='news-img-stripe';visual.append(stripe);
+      const body=document.createElement('div');body.className='news-body';
+      const date=document.createElement('div');date.className='news-date';date.textContent=text(row.date);
+      body.append(date,localized('div','news-title',row.title_uz,row.title_en),localized('div','news-excerpt',row.text_uz,row.text_en));
+      const url=externalLink(row.link);
+      if(url){const link=localized('a','news-link','Batafsil →','Read more →');link.href=url;link.target='_blank';link.rel='noopener noreferrer';body.append(link);}
+      card.append(visual,body); grid.append(card);
+    });
+  }
+  sections.forEach(async section => {
+    try {
+      const response=await fetch(new URL('content/'+section+'.json',base),{cache:'no-cache'});
+      if(!response.ok)return;
+      const data=await response.json(); if(!data || typeof data!=='object')return;
+      applyFields(section,data);
+      if(section==='news')appendNews(data.additional);
+    } catch (_) { /* Original HTML remains usable when data cannot be loaded. */ }
+  });
+})();

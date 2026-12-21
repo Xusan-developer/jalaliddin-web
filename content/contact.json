@@ -1,0 +1,92 @@
+{
+  "field_1": {
+    "uz": "Biz bilan bog'laning",
+    "en": "Get in Touch"
+  },
+  "field_2": {
+    "uz": "Ariza topshiring",
+    "en": "Apply Today"
+  },
+  "field_3": {
+    "uz": "Farzandingizning ta'lim yo'lini biz bilan boshlang.",
+    "en": "Begin your child's educational journey with us."
+  },
+  "field_4": {
+    "uz": "Manzil",
+    "en": "Address"
+  },
+  "field_5": {
+    "uz": "Telefon",
+    "en": "Phone"
+  },
+  "field_6": {
+    "uz": "Elektron pochta",
+    "en": "Email"
+  },
+  "field_7": {
+    "uz": "Ish vaqti",
+    "en": "Working Hours"
+  },
+  "field_8": {
+    "uz": "Dush–Jum: 08:00–17:00",
+    "en": "Mon–Fri: 08:00–17:00"
+  },
+  "field_9": {
+    "uz": "Ariza formasi",
+    "en": "Application Form"
+  },
+  "field_10": {
+    "uz": "Ota-ona ismi",
+    "en": "Parent Name"
+  },
+  "field_11": {
+    "uz": "Telefon",
+    "en": "Phone"
+  },
+  "field_12": {
+    "uz": "Bola ismi",
+    "en": "Child's Name"
+  },
+  "field_13": {
+    "uz": "Sinf",
+    "en": "Grade"
+  },
+  "field_14": {
+    "uz": "Sinfni tanlang",
+    "en": "Select grade"
+  },
+  "field_15": {
+    "uz": "Tayyorlov guruhi (69M so'm/yil)",
+    "en": "Foundation (69M UZS/year)"
+  },
+  "field_16": {
+    "uz": "1–4-sinf (77M so'm/yil)",
+    "en": "Grade 1–4 (77M UZS/year)"
+  },
+  "field_17": {
+    "uz": "5–7-sinf (77M so'm/yil)",
+    "en": "Grade 5–7 (77M UZS/year)"
+  },
+  "field_18": {
+    "uz": "8–11-sinf (79M so'm/yil)",
+    "en": "Grade 8–11 (79M UZS/year)"
+  },
+  "field_19": {
+    "uz": "Qo'shimcha ma'lumot (ixtiyoriy)",
+    "en": "Additional info (optional)"
+  },
+  "field_20": {
+    "uz": "Ariza yuborish →",
+    "en": "Submit Application →"
+  },
+  "field_21": {
+    "uz": "Elektron pochta oynasi ochildi",
+    "en": "Email draft opened"
+  },
+  "field_22": {
+    "uz": "Arizani yuborish uchun pochta dasturida Send tugmasini bosing.",
+    "en": "To submit your application, press Send in your email app."
+  },
+  "field_23": "Beruniy ko'chasi 3, Toshkent, O'zbekiston",
+  "field_24": "+998 90 131 15 15"
+}

@@ -1,0 +1,2533 @@
+{
+  "media": {
+    "input": "uploads",
+    "output": "/uploads",
+    "extensions": [
+      "jpg",
+      "jpeg",
+      "png",
+      "webp"
+    ],
+    "maxsize": "5MB"
+  },
+  "content": [
+    {
+      "name": "nav",
+      "label": "Navigatsiya",
+      "type": "file",
+      "path": "content/nav.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "field_1",
+          "label": "Bosh sahifa",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_2",
+          "label": "Biz haqimizda",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_3",
+          "label": "Dasturlar",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_4",
+          "label": "O'qituvchilar",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_5",
+          "label": "Yangiliklar",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_6",
+          "label": "Aloqa",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        }
+      ],
+      "operations": false
+    },
+    {
+      "name": "home",
+      "label": "Bosh sahifa va yutuqlar",
+      "type": "file",
+      "path": "content/home.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "field_1",
+          "label": "Cambridge dasturi asosida",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_2",
+          "label": "Kelajak uchun ta'lim",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_3",
+          "label": "Jalaliddin International School — Toshkentdagi Cambridge dasturida ingiliz tilida ta'lim beruvchi xa",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "text",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "text",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_4",
+          "label": "O'quvchilar",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_5",
+          "label": "Davlat",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_6",
+          "label": "Yil tajriba",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_7",
+          "label": "Ariza topshirish",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_8",
+          "label": "Ko'proq bilish",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_9",
+          "label": "📌 Asosiy yutuqlar",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_10",
+          "label": "IELTS 8.0 — 9-sinf o'quvchisi",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_11",
+          "label": "AQSh, Yaponiya olimpiadalari finalchilari",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_12",
+          "label": "IELTS 7.0 — 12 yashar o'quvchi",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_13",
+          "label": "20+ ijtimoiy himoyaga muhtoj o'quvchi — bepul",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_14",
+          "label": "O'zbekistondagi yagona professional ot klubi",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_15",
+          "label": "Statistika — 420+",
+          "type": "string"
+        },
+        {
+          "name": "field_16",
+          "label": "Statistika — 13",
+          "type": "string"
+        },
+        {
+          "name": "field_17",
+          "label": "Statistika — 7+",
+          "type": "string"
+        },
+        {
+          "name": "field_18",
+          "label": "Yutuq yili — 2024",
+          "type": "string"
+        },
+        {
+          "name": "field_19",
+          "label": "Yutuq yili — 2024",
+          "type": "string"
+        },
+        {
+          "name": "field_20",
+          "label": "Yutuq yili — 2023",
+          "type": "string"
+        },
+        {
+          "name": "field_21",
+          "label": "Yutuq yili — Doimiy",
+          "type": "string"
+        },
+        {
+          "name": "field_22",
+          "label": "Yutuq yili — 2021",
+          "type": "string"
+        }
+      ],
+      "operations": false
+    },
+    {
+      "name": "about",
+      "label": "Maktab haqida",
+      "type": "file",
+      "path": "content/about.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "field_1",
+          "label": "Biz haqimizda",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_2",
+          "label": "Mukammal ta'lim — yorqin istiqbol",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_3",
+          "label": "Jalaliddin International School 2019 yilda Toshkentda tashkil etilgan. Biz Cambridge dasturi asosida",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "text",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "text",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_4",
+          "label": "Maktabimizda 13 davlat fuqarolari ta'lim oladi va ishlaydi. Bullingga qarshi maxsus tizim, professio",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "text",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "text",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_5",
+          "label": "Mukammallik",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_6",
+          "label": "Yuqori akademik va shaxsiy standartlar",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_7",
+          "label": "Hurmat",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_8",
+          "label": "Har bir shaxsga birday e'tibor",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_9",
+          "label": "Mas'uliyat",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_10",
+          "label": "Harakat va so'zlar uchun javobgarlik",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_11",
+          "label": "Empatiya",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_12",
+          "label": "Mehr va tushunishni tarbiyalash",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_13",
+          "label": "Joriy o'quvchilar",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_14",
+          "label": "Davlat vakillari",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_15",
+          "label": "Stipendiali o'quvchilar",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_16",
+          "label": "Eng yuqori IELTS ball",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_17",
+          "label": "Statistika — 420+",
+          "type": "string"
+        },
+        {
+          "name": "field_18",
+          "label": "Statistika — 13",
+          "type": "string"
+        },
+        {
+          "name": "field_19",
+          "label": "Statistika — 20+",
+          "type": "string"
+        },
+        {
+          "name": "field_20",
+          "label": "Statistika — 8.0",
+          "type": "string"
+        }
+      ],
+      "operations": false
+    },
+    {
+      "name": "programs",
+      "label": "Ta’lim dasturlari va narxlar",
+      "type": "file",
+      "path": "content/programs.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "field_1",
+          "label": "Ta'lim dasturlari",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_2",
+          "label": "Cambridge dasturi bo'yicha ta'lim",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_3",
+          "label": "Tayyorlov guruhidan 11-sinfgacha — har yosh uchun mos dastur.",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_4",
+          "label": "Tayyorlov — 4-sinf",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_5",
+          "label": "Cambridge Primary",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_6",
+          "label": "Ingliz tilida asosiy ko'nikmalar",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_7",
+          "label": "Matematika, fan va ijtimoiy fanlar",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_8",
+          "label": "Amaliy va ijodiy loyihalar",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_9",
+          "label": "Yiliga: 69–77 mln so'm",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_10",
+          "label": "5–7-sinf",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_11",
+          "label": "Cambridge Lower Secondary",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_12",
+          "label": "Mustaqil fikrlash va tahlil",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_13",
+          "label": "Chet tili, matematika, fan, tarix",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_14",
+          "label": "Olimpiada va loyiha ishi",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_15",
+          "label": "Yiliga: 77 mln so'm",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_16",
+          "label": "8–11-sinf",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_17",
+          "label": "Cambridge Upper Secondary",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_18",
+          "label": "IGCSE va AS/A Level tayyorgarligi",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_19",
+          "label": "Dunyo universitetlariga kirish",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_20",
+          "label": "IELTS va xalqaro olimpiadalar",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_21",
+          "label": "Yiliga: 79 mln so'm",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        }
+      ],
+      "operations": false
+    },
+    {
+      "name": "teachers",
+      "label": "O‘qituvchilar",
+      "type": "file",
+      "path": "content/teachers.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "field_1",
+          "label": "Jamoamiz",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_2",
+          "label": "Tajribali o'qituvchilar",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_3",
+          "label": "13 davlatdan kelgan professional pedagoglar jamoasi.",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_4",
+          "label": "Amina Karimova",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_5",
+          "label": "Ingliz tili",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_6",
+          "label": "12 yil tajriba · Cambridge sertifikati",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_7",
+          "label": "James Sullivan",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_8",
+          "label": "Matematika",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_9",
+          "label": "8 yil tajriba · MSc Matematika",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_10",
+          "label": "Liliya Kim",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_11",
+          "label": "Fan va Biologiya",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_12",
+          "label": "10 yil tajriba · PhD",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_13",
+          "label": "Mark Tomas",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_14",
+          "label": "Tarix va Jamiyat",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_15",
+          "label": "15 yil tajriba · MA Tarix",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_16",
+          "label": "Ism bosh harflari — AK",
+          "type": "string"
+        },
+        {
+          "name": "field_17",
+          "label": "Davlat belgisi — 🇺🇿",
+          "type": "string"
+        },
+        {
+          "name": "field_18",
+          "label": "Ism bosh harflari — JS",
+          "type": "string"
+        },
+        {
+          "name": "field_19",
+          "label": "Davlat belgisi — 🇬🇧",
+          "type": "string"
+        },
+        {
+          "name": "field_20",
+          "label": "Ism bosh harflari — LK",
+          "type": "string"
+        },
+        {
+          "name": "field_21",
+          "label": "Davlat belgisi — 🇰🇷",
+          "type": "string"
+        },
+        {
+          "name": "field_22",
+          "label": "Ism bosh harflari — MT",
+          "type": "string"
+        },
+        {
+          "name": "field_23",
+          "label": "Davlat belgisi — 🇺🇸",
+          "type": "string"
+        },
+        {
+          "name": "field_24",
+          "label": "O‘qituvchi rasmi 1",
+          "type": "image",
+          "options": {
+            "extensions": [
+              "jpg",
+              "jpeg",
+              "png",
+              "webp"
+            ],
+            "maxsize": "5MB"
+          }
+        },
+        {
+          "name": "field_25",
+          "label": "O‘qituvchi rasmi 2",
+          "type": "image",
+          "options": {
+            "extensions": [
+              "jpg",
+              "jpeg",
+              "png",
+              "webp"
+            ],
+            "maxsize": "5MB"
+          }
+        },
+        {
+          "name": "field_26",
+          "label": "O‘qituvchi rasmi 3",
+          "type": "image",
+          "options": {
+            "extensions": [
+              "jpg",
+              "jpeg",
+              "png",
+              "webp"
+            ],
+            "maxsize": "5MB"
+          }
+        },
+        {
+          "name": "field_27",
+          "label": "O‘qituvchi rasmi 4",
+          "type": "image",
+          "options": {
+            "extensions": [
+              "jpg",
+              "jpeg",
+              "png",
+              "webp"
+            ],
+            "maxsize": "5MB"
+          }
+        }
+      ],
+      "operations": false
+    },
+    {
+      "name": "news",
+      "label": "Yangiliklar",
+      "type": "file",
+      "path": "content/news.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "field_1",
+          "label": "Yangiliklar",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_2",
+          "label": "Maktab hayoti",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_3",
+          "label": "Yutuq",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_4",
+          "label": "O'quvchilarimiz Yaponiya olimpiadasida 🇯🇵",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_5",
+          "label": "JIS o'quvchilari Yaponiyada bo'lib o'tadigan xalqaro matematika olimpiadasiga yo'llanma olishdi. Bu ",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "text",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "text",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_6",
+          "label": "Batafsil →",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_7",
+          "label": "IELTS",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_8",
+          "label": "12 yashar o'quvchi IELTS dan 7.0 oldi",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_9",
+          "label": "6-sinf o'quvchimiz Muhammadamin IELTS imtihonida 7.0 ball — ajoyib natija!",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_10",
+          "label": "Batafsil →",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_11",
+          "label": "Klub",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_12",
+          "label": "Ot klubi: yangi mavsum boshlandi",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_13",
+          "label": "O'zbekistondagi yagona maktab ot klubida yangi darslar mavsumi boshlandi. Ro'yxatga yozilish ochiq.",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "text",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_14",
+          "label": "Batafsil →",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_15",
+          "label": "Yangilik belgisi — 🏆",
+          "type": "string"
+        },
+        {
+          "name": "field_16",
+          "label": "Yangilik sanasi — Dekabr 2024",
+          "type": "string"
+        },
+        {
+          "name": "field_17",
+          "label": "Yangilik belgisi — 📚",
+          "type": "string"
+        },
+        {
+          "name": "field_18",
+          "label": "Yangilik sanasi — Noyabr 2024",
+          "type": "string"
+        },
+        {
+          "name": "field_19",
+          "label": "Yangilik belgisi — 🐎",
+          "type": "string"
+        },
+        {
+          "name": "field_20",
+          "label": "Yangilik sanasi — Oktyabr 2024",
+          "type": "string"
+        },
+        {
+          "name": "field_21",
+          "label": "Yangilik rasmi 1",
+          "type": "image",
+          "options": {
+            "extensions": [
+              "jpg",
+              "jpeg",
+              "png",
+              "webp"
+            ],
+            "maxsize": "5MB"
+          }
+        },
+        {
+          "name": "field_22",
+          "label": "Yangilik rasmi 2",
+          "type": "image",
+          "options": {
+            "extensions": [
+              "jpg",
+              "jpeg",
+              "png",
+              "webp"
+            ],
+            "maxsize": "5MB"
+          }
+        },
+        {
+          "name": "field_23",
+          "label": "Yangilik rasmi 3",
+          "type": "image",
+          "options": {
+            "extensions": [
+              "jpg",
+              "jpeg",
+              "png",
+              "webp"
+            ],
+            "maxsize": "5MB"
+          }
+        },
+        {
+          "name": "field_24",
+          "label": "Batafsil havolasi 1",
+          "type": "string"
+        },
+        {
+          "name": "field_25",
+          "label": "Batafsil havolasi 2",
+          "type": "string"
+        },
+        {
+          "name": "field_26",
+          "label": "Batafsil havolasi 3",
+          "type": "string"
+        },
+        {
+          "name": "additional",
+          "label": "Yangi yangiliklar",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "date",
+              "label": "Sana",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "title_uz",
+              "label": "Sarlavha (UZ)",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "title_en",
+              "label": "Title (EN)",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "text_uz",
+              "label": "Matn (UZ)",
+              "type": "text",
+              "required": true
+            },
+            {
+              "name": "text_en",
+              "label": "Text (EN)",
+              "type": "text",
+              "required": true
+            },
+            {
+              "name": "image",
+              "label": "Rasm",
+              "type": "image",
+              "options": {
+                "extensions": [
+                  "jpg",
+                  "jpeg",
+                  "png",
+                  "webp"
+                ],
+                "maxsize": "5MB"
+              }
+            },
+            {
+              "name": "link",
+              "label": "Batafsil havolasi (ixtiyoriy)",
+              "type": "string"
+            }
+          ]
+        }
+      ],
+      "operations": false
+    },
+    {
+      "name": "contact",
+      "label": "Aloqa va qabul",
+      "type": "file",
+      "path": "content/contact.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "field_1",
+          "label": "Biz bilan bog'laning",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_2",
+          "label": "Ariza topshiring",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_3",
+          "label": "Farzandingizning ta'lim yo'lini biz bilan boshlang.",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_4",
+          "label": "Manzil",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_5",
+          "label": "Telefon",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_6",
+          "label": "Elektron pochta",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_7",
+          "label": "Ish vaqti",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_8",
+          "label": "Dush–Jum: 08:00–17:00",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_9",
+          "label": "Ariza formasi",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_10",
+          "label": "Ota-ona ismi",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_11",
+          "label": "Telefon",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_12",
+          "label": "Bola ismi",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_13",
+          "label": "Sinf",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_14",
+          "label": "Sinfni tanlang",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_15",
+          "label": "Tayyorlov guruhi (69M so'm/yil)",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_16",
+          "label": "1–4-sinf (77M so'm/yil)",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_17",
+          "label": "5–7-sinf (77M so'm/yil)",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_18",
+          "label": "8–11-sinf (79M so'm/yil)",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_19",
+          "label": "Qo'shimcha ma'lumot (ixtiyoriy)",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_20",
+          "label": "Ariza yuborish →",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_21",
+          "label": "Elektron pochta oynasi ochildi",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_22",
+          "label": "Arizani yuborish uchun pochta dasturida Send tugmasini bosing.",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_23",
+          "label": "Aloqa ma’lumoti — Beruniy ko'chasi 3, Toshkent, O'zbekiston",
+          "type": "string"
+        },
+        {
+          "name": "field_24",
+          "label": "Aloqa ma’lumoti — +998 90 131 15 15",
+          "type": "string"
+        }
+      ],
+      "operations": false
+    },
+    {
+      "name": "footer",
+      "label": "Pastki qism",
+      "type": "file",
+      "path": "content/footer.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "field_1",
+          "label": "© 2025 Jalaliddin International School. Barcha huquqlar himoyalangan.",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_2",
+          "label": "Bosh sahifa",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_3",
+          "label": "Biz haqimizda",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "field_4",
+          "label": "Aloqa",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        }
+      ],
+      "operations": false
+    }
+  ]
+}
