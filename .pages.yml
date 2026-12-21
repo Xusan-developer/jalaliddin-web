@@ -131,6 +131,25 @@
               "required": true
             }
           ]
+        },
+        {
+          "name": "gallery",
+          "label": "Foto lavhalar",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
         }
       ],
       "operations": false
@@ -2004,6 +2023,87 @@
         }
       ],
       "operations": false
+    },
+    {
+      "name": "gallery",
+      "label": "Foto lavhalar",
+      "type": "file",
+      "path": "content/gallery.json",
+      "format": "json",
+      "operations": false,
+      "fields": [
+        {
+          "name": "title",
+          "label": "Sarlavha",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "description",
+          "label": "Tavsif",
+          "type": "object",
+          "fields": [
+            {
+              "name": "uz",
+              "label": "O‘zbekcha",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "en",
+              "label": "English",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "photos",
+          "label": "Rasmlar",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "image",
+              "label": "Rasm",
+              "type": "image",
+              "required": true,
+              "options": {
+                "extensions": [
+                  "jpg",
+                  "jpeg",
+                  "png",
+                  "webp"
+                ],
+                "maxsize": "5MB"
+              }
+            },
+            {
+              "name": "caption_uz",
+              "label": "Rasm izohi (UZ)",
+              "type": "string"
+            },
+            {
+              "name": "caption_en",
+              "label": "Photo caption (EN)",
+              "type": "string"
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "contact",

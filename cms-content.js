@@ -1,7 +1,7 @@
 /* Public content only. No credentials or CMS authentication are stored here. */
 (() => {
   'use strict';
-  const sections = ['nav','home','about','programs','teachers','news','contact','footer'];
+  const sections = ['nav','home','about','programs','teachers','news','gallery','contact','footer'];
   const base = new URL('.', document.baseURI);
   const text = (v) => typeof v === 'string' ? v : '';
   function imageUrl(value) {
@@ -65,6 +65,37 @@
       card.append(visual,body); grid.append(card);
     });
   }
+  function renderGallery(rows) {
+    const grid=document.getElementById('galleryGrid');
+    const empty=document.getElementById('galleryEmpty');
+    const dialog=document.getElementById('galleryDialog');
+    const full=document.getElementById('galleryFullImage');
+    const caption=document.getElementById('galleryCaption');
+    const close=document.getElementById('galleryClose');
+    if(!grid || !empty || !dialog || !full || !caption || !close || !Array.isArray(rows)) return;
+    close.addEventListener('click',()=>dialog.close());
+    dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
+    dialog.addEventListener('close',()=>full.removeAttribute('src'));
+    const updateEmpty=()=>{empty.hidden=grid.children.length>0};
+    rows.forEach(row=>{
+      if(!row || typeof row!=='object')return;
+      const url=imageUrl(row.image);if(!url)return;
+      const uz=text(row.caption_uz),en=text(row.caption_en);
+      const figure=document.createElement('figure');figure.className='gallery-card';
+      const button=document.createElement('button');button.className='gallery-photo';button.type='button';
+      const img=document.createElement('img');img.src=url;img.loading='lazy';img.decoding='async';img.alt=uz||en||'JIS';
+      img.addEventListener('error',()=>{figure.remove();updateEmpty()},{once:true});
+      const label=localized('figcaption','gallery-caption',uz,en);
+      button.setAttribute('aria-label',(uz||en||'JIS')+' — view photo');
+      button.append(img);figure.append(button,label);grid.append(figure);
+      button.addEventListener('click',()=>{
+        full.src=url;full.alt=uz||en||'JIS';
+        caption.dataset.uz=uz;caption.dataset.en=en;caption.textContent=document.documentElement.lang==='en'?en:uz;
+        if(typeof dialog.showModal==='function')dialog.showModal();
+      });
+    });
+    updateEmpty();
+  }
   sections.forEach(async section => {
     try {
       const response=await fetch(new URL('content/'+section+'.json',base),{cache:'no-cache'});
@@ -72,6 +103,7 @@
       const data=await response.json(); if(!data || typeof data!=='object')return;
       applyFields(section,data);
       if(section==='news')appendNews(data.additional);
+      if(section==='gallery')renderGallery(data.photos);
     } catch (_) { /* Original HTML remains usable when data cannot be loaded. */ }
   });
 })();
