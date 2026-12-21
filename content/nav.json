@@ -1,0 +1,26 @@
+{
+  "field_1": {
+    "uz": "Bosh sahifa",
+    "en": "Home"
+  },
+  "field_2": {
+    "uz": "Biz haqimizda",
+    "en": "About"
+  },
+  "field_3": {
+    "uz": "Dasturlar",
+    "en": "Programs"
+  },
+  "field_4": {
+    "uz": "O'qituvchilar",
+    "en": "Teachers"
+  },
+  "field_5": {
+    "uz": "Yangiliklar",
+    "en": "News"
+  },
+  "field_6": {
+    "uz": "Aloqa",
+    "en": "Contact"
+  }
+}
